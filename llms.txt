@@ -1,0 +1,41 @@
+# Google Cloud認定資格クイズ
+
+> 「Google Cloud認定資格クイズ」は、全750問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Google Cloud Digital Leader、Associate Cloud Engineer、Professional Cloud Architect、Professional Cloud Developer、Professional Cloud Security Engineerの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+- 収録問題数: 750問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [Google Cloud認定資格クイズ](https://google-cloud-digital-leader-quiz.vercel.app/): Google Cloud Digital Leader、Associate Cloud Engineer、Professional Cloud Architect、Professional Cloud Developer、Professional Cloud Security Engineerの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+## 例題
+
+- Q. Compute Engineで作成する主なリソースは？
+  - 選択肢: 仮想マシンインスタンス / BIダッシュボード / メールアカウント / SSL証明書だけ
+  - 正解: 仮想マシンインスタンス
+- Q. Associate Cloud Engineer 実務問題33：デフォルトVPCに含まれるものは？
+  - 選択肢: 自動作成されたサブネットやファイアウォールルール / BigQueryテーブルだけ / 請求先アカウントだけ / Cloud Storageバケットだけ
+  - 正解: 自動作成されたサブネットやファイアウォールルール
+- Q. Associate Cloud Engineer 設計問題65：最小権限の原則とは？
+  - 選択肢: 必要な権限だけ付与する / 全員にOwnerを付ける / 認証を無効化する / 鍵を公開する
+  - 正解: 必要な権限だけ付与する
+- Q. Associate Cloud Engineer 運用問題97：ライフサイクル管理の用途は？
+  - 選択肢: 古いオブジェクトの削除やストレージクラス変更 / VMのCPU増設だけ / IAM削除専用 / DNS転送専用
+  - 正解: 古いオブジェクトの削除やストレージクラス変更
+- Q. Associate Cloud Engineer 確認問題129：GKEでPodを外部公開する代表的な方法は？
+  - 選択肢: ServiceやIngressを使う / 請求アカウントを削除する / IAMロール名を変える / ログを無効化する
+  - 正解: ServiceやIngressを使う
+
+## よくある質問
+
+- 「Google Cloud認定資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全750問を収録しています（5つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
